@@ -1,16 +1,44 @@
-## Hi there 👋
+YO, I'm PixelPower_rocks 
 
-<!--
-**kartik123gautam-commits/kartik123gautam-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+«Professional button clicker. Amateur bug creator.
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-  I make games because playing them wasn't enough.
+-  I write code.
+-  Bugs are my biggest contributors.
+-  Powered by absolutely questionable decisions.
+-  Trying to become a software developer.
+
+ Stuff I've Made
+
+Five Nights With Teddy's
+
+- An original horror game.
+- Made with HTML, CSS and JavaScript.
+- Yes, the teddy bears are the problem.
+
+🔗 "PLAY THE GAME" (https://kartik123gautam-commits.github.io/five-nights-with-teddys/)
+
+ My Weapons
+
+- HTML
+- CSS
+- JavaScript
+- GitHub
+  
+
+📊 Developer Status
+
+- Bugs fixed: 1
+- Bugs created: 47
+- Stack Overflow visits: classified
+- Motivation: "undefined"
+
+ My idea
+
+"A game Which Works on my device."
+
+---
+
+If it works, don't touch it. 💀
